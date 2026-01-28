@@ -15,6 +15,9 @@
         <div class="mb-3">
             <input type="number" class="form-control p-3" v-model="viewersCount" placeholder="Korishlar soni" />
         </div>
+        <div class="mb-3">
+            <input type="text" class="form-control p-3" v-model="link" placeholder="Kino linki" />
+        </div>
         <button @click="addMovie" type="submit" class="btn btn-primary">Kino qo'shish</button>
     </form>
     </div>
@@ -27,6 +30,7 @@ const emit = defineEmits(['add-movie'])
 
 const movieName = ref('')
 const viewersCount = ref('')
+const link = ref('')
 
 const addMovie = (e) => {
   e.preventDefault()
@@ -35,7 +39,8 @@ const addMovie = (e) => {
     title: movieName.value.trim(),
     viewers: Number(viewersCount.value),
     liked: false,
-    favorite: false
+    favorite: false,
+    link: link.value.trim()
   }
 
   if (!newMovie.title) return

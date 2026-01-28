@@ -19,7 +19,7 @@ export default {
 </script>
 
 <template>
-  <li
+  <a :href="movie.link" target="_blank"
     class="list-group-item d-flex justify-content-between align-items-center"
     :class="{ like: movie.liked, fovorite: movie.favorite }"
     @dblclick="onToggleLike"
@@ -39,7 +39,7 @@ export default {
 
       <i class="fa-solid fa-star"></i>
     </div>
-  </li>
+  </a>
 </template>
 
 <style scoped>

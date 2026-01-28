@@ -7,16 +7,16 @@ import MovieList from './components/MovieList.vue'
 import MovieAdd from './components/MovieAdd.vue'
 
 const movies = ref([
-  { title: 'Inception', viewers: 1500, liked: true, favorite: true },
-  { title: 'The Dark Knight', viewers: 2000, liked: false, favorite: false },
-  { title: 'Interstellar', viewers: 1800, liked: false, favorite: false },
-  { title: 'Parasite', viewers: 2200, liked: false, favorite: false },
-  { title: 'Avengers: Endgame', viewers: 2500, liked: false, favorite: false },
-  { title: 'Jumanji', viewers: 1300, liked: false, favorite: false },
-  { title: 'Titanic', viewers: 3000, liked: false, favorite: false },
-  { title: 'The Matrix', viewers: 1700, liked: false, favorite: false },
-  { title: 'Forrest Gump', viewers: 1600, liked: false, favorite: false },
-  { title: 'The Godfather', viewers: 2400, liked: false, favorite: false }
+  { title: 'Inception', viewers: 1500, liked: true, favorite: true, link: 'http://asilmedia.org/10761-muqaddima-uzbek-tilida-2010-ozbek-tarjima-kino-hd.html' },
+  { title: 'The Dark Knight', viewers: 2000, liked: false, favorite: false, link: 'http://asilmedia.org/8580-betmen-jokerga-qarshi-qora-ritsar-temnyy-rycar-betmen-protiv-dzhokera-hd-uzbek-ozbek-tilida-tas-ix-skachat-download.html' },
+  { title: 'Interstellar', viewers: 1800, liked: false, favorite: false, link: 'https://kinobor.info/tarjima-kinolar/2907-interstellar-uzbek-tilida.html' },
+  { title: 'Parasite', viewers: 2200, liked: false, favorite: false, link: 'http://asilmedia.org/10518-parazit-uzbek-tilida-ozbekcha-tarjima-kino-2019-hd.html' },
+  { title: 'Avengers: Endgame', viewers: 2500, liked: false, favorite: false, link: 'https://m.ok.ru/video/1278204316359' },
+  { title: 'Jumanji', viewers: 1300, liked: false, favorite: false, link: 'http://asilmedia.org/10725-jumanji-1-uzbek-tilida-1995-kino-hd.html' },
+  { title: 'Titanic', viewers: 3000, liked: false, favorite: false, link: 'https://tarjima-kinolar.net/load/triller/titanik_uzbek_tilida_1997_kino_skachat_fhd/27-1-0-3894' },
+  { title: 'The Matrix', viewers: 1700, liked: false, favorite: false, link: 'http://asilmedia.org/9269-matritsa-matrix-matriks-uzbek-tilida-1999-hd-ozbek-tarjima-tas-ix-skachat.html' },
+  { title: 'Forrest Gump', viewers: 1600, liked: false, favorite: false, link: 'https://kinolar.tv/load/komedija/forrest_gamp_uzbek_tilida_1994_kino_skachat_fhd/17-1-0-5107' },
+  { title: 'The Godfather', viewers: 2400, liked: false, favorite: false, link: 'http://asilmedia.org/9057-choqintirgan-ota-1-uzbek-tarjima-1972-hd-ozbek-tilida-tas-ix-skachat.html'  }
 ])
 const searchTerm = ref('')
 const activeFilter = ref('all')
@@ -83,6 +83,7 @@ const favoriteMovies = () => {
         @toggle-favorite="toggleFavorite"/>
     <MovieAdd class="component" @add-movie="addMovie" />
   </div>
+
 </template>
 
 <style>
